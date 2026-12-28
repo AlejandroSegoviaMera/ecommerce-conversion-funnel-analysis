@@ -1,4 +1,4 @@
-# Ecommerce-conversion-funnel-analysis
+# Ecommerce conversion funnel analysis
 I analyzed 4 million e-commerce events to find where shoppers stopped progressing through the view → cart → purchase funnel. The project uses the first 2 million events from each monthly file for October and November 2019.
 
 Using Python and pandas, I grouped events by user and session, classified sessions by the events they contained, and compared the two months. I used Matplotlib and Seaborn to visualize how funnel patterns varied by price range, product category, and brand.
